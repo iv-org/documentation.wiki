@@ -1,3 +1,7 @@
+Enable "watch repository" on github for getting notifications for every new issue or comments in the repository.
+
+![image](https://github.com/iv-org/documentation/assets/4016501/7b39467c-e110-439f-bd0b-67940f0995c9)
+
 ## The first time, when the instance request was just submitted
 These are some raw steps to validate a good instance, you may edit this page if you have more steps to do in mind:
 1. Look at the source code of the instance on most pages (channel page, home page, popular page). Check if you find any trace of modification with a vanilla instance.  
