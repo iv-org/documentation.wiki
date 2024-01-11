@@ -4,9 +4,12 @@ These are some raw steps to validate a good instance, you may edit this page if 
    If the instance does not specify a source code URL and there are some modifications, then ask to publish the modifications.
 2. In the source code, check for any trace of tracker or weird script. Ask to remove them if possible. Otherwise, tell them to fill the "Analytics" section if not already done.
    Strange or weird scripts are not allowed. Cryptominers, info stealer and so on.
-3. Check if the instance is up-to-date (should be at the very least 2 weeks old). If not ask to update and tell to keep the instance up to date.
-4. Check if the instance is behind a CDN like Cloudflare. If so, then check if it's mentioned in "Man in the Middle".
-5. Ask if the two tutorials (ipv6 rotator and improve instance performance) were followed. ipv6 rotator is a must
+   Use browser network tab or ublock origin/umatrix for helping you with that.
+3. Check if the instance has completed all the steps in the post install: https://docs.invidious.io/installation/#post-install-configuration. (https_only, domain).
+   You can request for the RSS feed of a channel. If you see `https://theinstancedomain.com` after `<media:thumbnail url="` then it's good.
+4. Check if the instance is up-to-date (should be at the very least 2 weeks old). If not ask to update and tell to keep the instance up to date.
+5. Check if the instance is behind a CDN like Cloudflare. If so, then check if it's mentioned in "Man in the Middle".
+6. Ask if the two tutorials (ipv6 rotator and improve instance performance) were followed. ipv6 rotator is a must
 
 You can add Github labels to help you like "passed-checks" or "passed-uptime" or "failed-checks". This will help the maintainers.
 
