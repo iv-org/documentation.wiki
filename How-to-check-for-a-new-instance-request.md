@@ -9,7 +9,7 @@ These are some raw steps to validate a good instance, you may edit this page if 
 2. In the source code, check for any trace of tracker or weird script. Ask to remove them if possible. Otherwise, tell them to fill the "Analytics" section if not already done.
    Strange or weird scripts are not allowed. Cryptominers, info stealer and so on.
    Use browser network tab or ublock origin/umatrix for helping you with that.
-3. Check if the instance has completed all the steps in the post install: https://docs.invidious.io/installation/#post-install-configuration. (https_only, domain).
+3. Check if the instance has completed all the steps in the post install: https://docs.invidious.io/installation/#post-install-configuration. (https_only, domain).  
    You can request for the RSS feed of a channel. If you see `https://theinstancedomain.com` after `<media:thumbnail url="` then it's good.
 4. Check if the instance is up-to-date (should be at the very least 2 weeks old). If not ask to update and tell to keep the instance up to date.
 5. Check if the instance is behind a CDN like Cloudflare. If so, then check if it's mentioned in "Man in the Middle".
