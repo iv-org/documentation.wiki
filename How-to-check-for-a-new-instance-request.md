@@ -21,7 +21,7 @@ You can add Github labels to help you like "passed-checks" or "passed-uptime" or
 
 ## After 30 days
 
-1. Check on the uptime robot link if the instance has a good uptime.
+1. Check on the uptime robot link if the instance has a good uptime (over last 30 days).
 2. If good, then do a check again of the steps above.
 3. Add the instance at the end of the list in https://github.com/iv-org/documentation/blob/master/docs/installation.md. Mention cloudflare if needed.
 4. Close the issue
