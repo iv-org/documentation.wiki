@@ -1,27 +1,60 @@
-Enable "watch repository" on github for getting notifications for every new issue or comments in the repository.
+When a new instance request is submitted, follow these steps to ensure the instance meets the requirements.
 
-![image](https://github.com/iv-org/documentation/assets/4016501/7b39467c-e110-439f-bd0b-67940f0995c9)
+Feel free to edit this page if you have additional steps to suggest.
 
-## The first time, when the instance request was just submitted
+> [!TIP]
+> To get notifications for every new issue or comment in the repository, enable "watch repository" on GitHub:
+>
+> <img src="https://github.com/iv-org/documentation/assets/139829103/5ee11924-0661-4689-9d11-f6ee1c77388f" width="200">
 
-These are some raw steps to validate a good instance, you may edit this page if you have more steps to do in mind:
+## Initial checks
 
-1. Look at the source code of the instance on most pages (channel page, home page, popular page). Check if you find any trace of modification with a vanilla instance.  
-   If the instance does not specify a source code URL and there are some modifications, then ask to publish the modifications.
-2. In the source code, check for any trace of tracker or weird script. Ask to remove them if possible. Otherwise, tell them to fill the "Analytics" section if not already done.
-   Strange or weird scripts are not allowed. Cryptominers, info stealer and so on.
-   Use browser network tab or ublock origin/umatrix for helping you with that.
-3. Check if the instance has completed all the steps in the post install: https://docs.invidious.io/installation/#post-install-configuration. (`https_only`, `domain`, etc.).  
-   You can request for the RSS feed of a channel ([example](https://yewtu.be/feed/channel/UCuAXFkgsw1L7xaCfnd5JJOw) on the yewtu.be instance). If you see `https://theinstancedomain.com` after `<media:thumbnail url="` then it's good.
-4. Check if the instance is up-to-date (should be at the very least 2 weeks old). If not ask to update and tell to keep the instance up to date.
-5. Check if the instance is behind a CDN like Cloudflare. If so, then check if it's mentioned in "Man in the Middle".
-6. Ask if the two tutorials ([ipv6 rotator](https://docs.invidious.io/ipv6-rotator/) and [improve instance performance](https://docs.invidious.io/improve-public-instance/)) were followed. ipv6 rotator is a must
+### Source code modifications
 
-You can add Github labels to help you like "passed-checks" or "passed-uptime" or "failed-checks". This will help the maintainers.
+- Examine the source code of the instance on key pages like the channel page, home page, and popular page.
+- Check for any modifications compared to a vanilla instance.
+- If modifications are found and the instance does not provide a source code URL, request the modifications to be published.
+
+### Check for trackers or suspicious scripts
+
+- Review the page source code for tracking scripts or suspicious scripts. If you find any, request that the instance owner remove them.
+- Scripts that appear strange or potentially malicious are not permitted. Common examples you may encounter are [Cloudflare Web Analytics](https://developers.cloudflare.com/analytics/web-analytics/) or [Cloudflare JavaScript detections](https://developers.cloudflare.com/bots/reference/javascript-detections). However, there is also the possibility of more nefarious scripts like cryptominers or information stealers.
+- To help with identifying trackers and scripts, use the network tab in your web browser's developer tools or browser extensions like [uBlock Origin](https://github.com/gorhill/uBlock) or uMatrix. These tools can help reveal what scripts are loading and where they originate from.
+
+### Post-install configuration
+
+- Verify that the instance has completed all the steps in the post-install configuration as outlined in the [documentation](https://docs.invidious.io/installation/#post-install-configuration), including settings like `https_only`, `domain`, etc.
+- Request the RSS feed of a channel ([example on the yewtu.be instance](https://yewtu.be/feed/channel/UCuAXFkgsw1L7xaCfnd5JJOw)). If `https://theinstancedomain.com` appears after `<media:thumbnail url="`, the configuration is correct.
+
+### Instance updates
+
+- Ensure the instance is up-to-date, preferably no more than 2 weeks old.
+- If not, request the instance to be updated and emphasize the importance of keeping it current.
+
+### CDN usage
+
+- Check if the instance is behind a CDN like Cloudflare. If so, verify that it is mentioned in the "Man in the Middle" section.
+
+### Tutorial completion
+
+- Confirm that the instance administrator has followed the two tutorials: [IPv6 rotator](https://docs.invidious.io/ipv6-rotator/) and [Improving instance performance](https://docs.invidious.io/improve-public-instance/). The IPv6 rotator is mandatory.
+
+Use GitHub labels like "passed-checks", "passed-uptime", or "failed-checks" to assist maintainers in tracking the status of each instance.
 
 ## After 30 days
 
-1. Check on the uptime robot link if the instance has a good uptime (over last 30 days).
-2. If good, then do a check again of the steps above.
-3. Add the instance at the end of the list in https://github.com/iv-org/documentation/blob/master/docs/instances.md. Mention cloudflare if needed.
-4. Close the issue
+### Review uptime
+
+1. Review the Uptime Robot link to assess the instance's uptime over the last 30 days.
+
+### Repeat initial checks
+
+2. If the uptime is satisfactory, repeat the initial checks outlined above.
+
+### Final approval
+
+3. If the instance passes all checks, add it to the end of the list in the [instances.md](https://github.com/iv-org/documentation/blob/master/docs/instances.md) file. Mention Cloudflare usage if applicable.
+
+### Close the issue
+
+4. Close the issue.
