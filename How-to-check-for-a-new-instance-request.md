@@ -7,6 +7,44 @@ Feel free to edit this page if you have additional steps to suggest.
 >
 > <img src="https://github.com/iv-org/documentation/assets/139829103/5ee11924-0661-4689-9d11-f6ee1c77388f" width="200">
 
+## Flowchart
+
+<details>
+  <summary>🔀 <b>Click to expand the flowchart</b></summary>
+
+```mermaid
+graph TD
+ A[New instance request submitted] --> B{Initial checks}
+ B --> C{Source code modifications}
+ C -->|Modifications found| D[Request modifications to be published]
+ C -->|No modifications| E{Check for trackers or suspicious scripts}
+ E -->|Trackers or suspicious scripts found| F[Request removal]
+ E -->|No trackers or suspicious scripts| G{Security headers check}
+ G -->|Missing or misconfigured headers| H[Request fixes]
+ G -->|Headers properly configured| I{Post-install configuration}
+ I -->|Incomplete configuration| J[Request completion]
+ I -->|Configuration complete| K{Instance updates}
+ K -->|Not up-to-date| L[Request update]
+ K -->|Up-to-date| M{CDN usage}
+ M -->|Using CDN| N[Verify CDN mentioned in 'Man in the Middle' section]
+ M -->|No CDN| O{Tutorial completion}
+ O -->|Tutorials not completed| P[Request tutorial completion]
+ O -->|Tutorials completed| Q[Use GitHub labels to track status]
+ Q --> R{After 30 days}
+ R --> S{Review uptime}
+ S -->|Unsatisfactory uptime| T[Notify instance owner to improve uptime]
+ T --> U{Repeat initial checks}
+ S -->|Satisfactory uptime| U{Repeat initial checks}
+ U -->|Fails checks| V[Notify instance owner of issues]
+ V --> W{Allow 14 days for corrections}
+ W -->|Corrections made| U
+ W -->|No corrections made| X[Fail instance]
+ U -->|Passes checks| Y[Final approval - add to instances.md]
+ Y --> Z[Close the issue]
+```
+
+</details>
+
 ## Initial checks
 
 ### 1. Source code modifications
@@ -56,10 +94,16 @@ Use GitHub labels like "passed-checks", "passed-uptime", or "failed-checks" to a
 ### 1. Review uptime
 
 Review the Uptime Robot link to assess the instance's uptime over the last 30 days.
+- If the uptime is unsatisfactory, notify the instance owner to improve uptime before proceeding to the next step.
 
 ### 2. Repeat initial checks
 
-If the uptime is satisfactory, repeat the initial checks outlined above.
+Once the uptime is satisfactory, repeat the initial checks outlined above.
+- If the instance fails any of the checks, notify the instance owner of the specific issues that need to be corrected.
+- Allow 14 days for the instance owner to make the necessary corrections.
+  - If corrections are made within 14 days, repeat the initial checks.
+  - If no corrections are made after 14 days, fail the instance.
+- If the instance passes all checks, proceed to the next step.
 
 ### 3. Final approval
 
