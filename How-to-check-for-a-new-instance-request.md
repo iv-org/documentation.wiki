@@ -107,7 +107,10 @@ Once the uptime is satisfactory, repeat the initial checks outlined above.
 
 ### 3. Final approval
 
-If the instance passes all checks, add it to the end of the list in the [instances.md](https://github.com/iv-org/documentation/blob/master/docs/instances.md) file. Mention Cloudflare usage if applicable.
+If the instance passes all checks:
+- Add it to the end of the list in the [instances.md](https://github.com/iv-org/documentation/blob/master/docs/instances.md) file. Mention Cloudflare usage if applicable.
+- Ask @unixfox and/or @TheFrenchGhosty for adding the maintainer to the matrix room for public instance maintainers. Only if the maintainer provided their matrix username in the GitHub issue.
+- Add the instance on the official status page: https://updown.io/status_pages/resvf/edit
 
 ### 4. Close the issue
 
