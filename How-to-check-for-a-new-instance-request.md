@@ -87,13 +87,13 @@ graph TD
 
 - Confirm that the instance administrator has followed the two tutorials: [IPv6 rotator](https://docs.invidious.io/ipv6-rotator/) and [Improving instance performance](https://docs.invidious.io/improve-public-instance/). The IPv6 rotator is mandatory.
 
-Use GitHub labels like "passed-checks", "passed-uptime", or "failed-checks" to assist maintainers in tracking the status of each instance.
+Use GitHub labels like `passed-checks`, `passed-uptime`, or `failed-checks` to assist maintainers in tracking the status of each instance.
 
 ## After 30 days
 
 ### 1. Review uptime
 
-Review the Uptime Robot link to assess the instance's uptime over the last 30 days.
+Review the updown.io link to assess the instance's uptime over the last 30 days.
 - If the uptime is unsatisfactory, notify the instance owner to improve uptime before proceeding to the next step.
 
 ### 2. Repeat initial checks
