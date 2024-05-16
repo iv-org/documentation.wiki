@@ -62,6 +62,14 @@ graph TD
 ### 3. Security headers check
 
 - Verify that the instance has properly configured security headers. This includes headers like [`Content-Security-Policy`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy) (CSP), [`Strict-Transport-Security`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security) (HSTS), [`X-Content-Type-Options`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options), [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options), etc.
+  - A common misconfiguration is setting the HSTS header **only** on the subdomain serving the Invidious instance, rather than on the root domain. The HSTS header should be set on the root domain with the appropriate parameters:
+    - `max-age` of at least 31536000 seconds (1 year)
+    - `includeSubDomains` directive to apply HSTS to all subdomains of the root domain
+    - `preload` directive to enable [preloading](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security#preloading_strict_transport_security), allowing browsers to hardcode the HTTPS requirement for the domain
+  - Example of a properly configured HSTS header on the root domain:
+    ```
+    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+    ```
 - Use tools like [Security Headers](https://securityheaders.com/) or [Mozilla Observatory](https://observatory.mozilla.org/) to audit the security headers.
 - If any critical security headers are missing or misconfigured, request the instance administrator to address them.
 
